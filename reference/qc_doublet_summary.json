@@ -1,0 +1,25 @@
+{
+  "called_cells": 8751,
+  "genes": 37331,
+  "all_called_in_v3_whitelist": 8751,
+  "gene_threshold": 529,
+  "UMI_threshold": 800,
+  "spliced_to_gene_umi_threshold": 0.2,
+  "cells_excluded_by_primary_qc": 317,
+  "cells_after_primary_qc": 8434,
+  "predicted_doublets": 1135,
+  "unresolved_doublet_status": 2,
+  "residual_whitelist_artifact_droplets_excluded": 55,
+  "retained_cells": 7242,
+  "median_genes_retained": 3345.5,
+  "median_UMIs_retained": 6932.0,
+  "min_umi_per_gene_retained": 1.153295128939828,
+  "min_spliced_to_gene_umi_retained": 0.511058981233244,
+  "cells_umi_per_gene_lt_1_05": 0,
+  "software": {
+    "scanpy": "1.11.5",
+    "doubletdetection": "4.3.0.post1",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  }
+}
